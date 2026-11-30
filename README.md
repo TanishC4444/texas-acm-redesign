@@ -42,3 +42,7 @@ If officer tools report missing configuration, check `.env.local` and restart th
 ## Development references
 
 [Branch reconciliation](docs/BRANCH-RECONCILIATION.md) preserves the officer/backend work and newer calendar improvements. The reverted makeover stays reverted. [Earlier design notes](docs/project-guide.md) and [an earlier branch capture](docs/acm-branch-preview.jpg) are historical references, not screenshots of the current reconciled interface.
+
+---
+
+[Related projects and research — Tanish Chauhan](https://github.com/TanishC4444/TanishC4444/blob/main/WORK.md)
